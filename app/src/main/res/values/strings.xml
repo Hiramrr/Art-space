@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Art Space</string>
+    <string name="jetpack_cat">Jetpack Cat</string>
+    <string name="jetpack_cat_description">Jetpack Cat es una intrépida piloto felina
+        equipada con la última tecnología de propulsión a jet de Brigitte, y
+        está lista para llevar su adorable apoyo aéreo al campo de batalla.
+    </string>
+    <string name="dva">D.VA</string>
+    <string name="dva_description">D.Va era una jugadora profesional que ahora usa sus
+        habilidades para pilotear una armadura robótica de última generación y defender a su patria.
+    </string>
+    <string name="ashe">Ashe</string>
+    <string name="ashe_description">Ashe es la líder ambiciosa y calculadora de
+        la Banda Deadlock Rebels y una figura respetada en el bajo mundo criminal.
+    </string>
+    <string name="juno">Juno</string>
+    <string name="juno_description">Juno, el primer ser humano nacido en Marte, utiliza su
+        tecnología espacial para resolver cualquier problema que entre en su órbita.
+        Está decidida a salvar algún día su planeta natal.
+    </string>
+    <string name="lucio">Lúcio</string>
+    <string name="lucio_description">Lúcio es una celebridad mundial que
+        inspira el cambio social a través de la música y el activismo.
+    </string>
+    <string name="mei">Mei</string>
+    <string name="mei_description">Mei es una científica que tomó como suya la lucha por
+        conservar el medioambiente.
+    </string>
+    <string name="tracer">Tracer</string>
+    <string name="tracer_description">La antigua agente de Overwatch conocida como Tracer es una
+        aventurera que salta en el tiempo y es una incontenible fuerza del bien.
+    </string>
+    <string name="wuyang">Wuyang</string>
+    <string name="wuyang_description">Como dominador de la tecnología de sanación de la Facultad de
+        Agua de la Universidad de Wuxing, Wuyang está siempre listo para cambiar el curso la batalla.
+    </string>
+</resources>
